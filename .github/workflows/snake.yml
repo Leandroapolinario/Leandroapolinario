@@ -1,4 +1,4 @@
-name: Cobrinha de contribuições
+name: Atualiza os gráficos do perfil
 
 on:
   schedule:
@@ -15,12 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=%237C3AED&color_dots=%23ebedf0,%23D8B4FE,%23C084FC,%23A855F7,%237C3AED
             dist/snake-dark.svg?color_snake=%23C084FC&color_dots=%23161b22,%234C1D95,%236D28D9,%239333EA,%23C084FC
+      - name: Gera o gráfico de atividade
+        run: python3 .github/scripts/atividade.py
+        env:
+          USUARIO: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

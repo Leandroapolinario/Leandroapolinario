@@ -10,13 +10,20 @@
   <a href="https://www.credly.com/users/leandro-leite.a102e1e2"><img src="./assets/botao-credly.svg" height="36" alt="Credly"></a>
 </div>
 
-## Quatro carreiras, um só repositório
+## Liderança na AWS
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/aws-mobile.svg">
+  <img src="./assets/aws.svg" width="100%" alt="AWS Student Builder Group Leader na SPTech: lidero a comunidade de estudantes que aprende e constrói com a nuvem da AWS.">
+</picture>
+
+## Quatro áreas, uma só carreira
 
 Passei pelo Direito, pelo marketing e pela gestão de produto antes de chegar ao código. Hoje, junto tudo isso para entender o problema antes de escrever a solução.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/carreira-mobile.svg">
-  <img src="./assets/carreira.svg" width="100%" alt="Carreira como histórico do Git: Direito na UniSantos, MBA na USP, Hospital Edmundo Vasconcelos, CarHunt e KDR Tecnologia se unem à linha do código, com SPTech, Vivo e QI Tech.">
+  <img src="./assets/carreira.svg" width="100%" alt="Carreira como histórico do Git: Direito na UniSantos, MBA na USP, Hospital Edmundo Vasconcelos, CarHunt e KDR Tecnologia se unem à linha do código, com SPTech, Vivo, Bootcamp QI Tech e MongoDB AI Journey.">
 </picture>
 
 ## Projetos
@@ -30,11 +37,16 @@ Passei pelo Direito, pelo marketing e pela gestão de produto antes de chegar ao
 
 ## Meu teclado
 
-<div align="center">
-  <img src="./assets/teclado.svg" width="100%" alt="Tecnologias: TypeScript, React, Node.js, Java, Spring, Python, FastAPI, MongoDB, PostgreSQL, RAG, Docker, Kubernetes, Argo CD, GitHub Actions e Git">
-</div>
+Clique em uma tecla para ver onde uso cada tecnologia.
+
+<div align="center"><a href="https://github.com/Leandroapolinario?tab=repositories&language=typescript"><img src="./assets/tecla-typescript.svg" width="19.6%" align="top" alt="TypeScript"></a><a href="https://github.com/Leandroapolinario/Labefy"><img src="./assets/tecla-react.svg" width="19.6%" align="top" alt="React"></a><a href="https://github.com/Leandroapolinario/Desafio-CRUD"><img src="./assets/tecla-nodejs.svg" width="19.6%" align="top" alt="Node.js"></a><a href="https://github.com/Leandroapolinario?tab=repositories&language=java"><img src="./assets/tecla-java.svg" width="19.6%" align="top" alt="Java"></a><a href="https://github.com/Leandroapolinario/api-produtos"><img src="./assets/tecla-spring.svg" width="19.6%" align="top" alt="Spring"></a><br><a href="https://github.com/Leandroapolinario?tab=repositories&language=python"><img src="./assets/tecla-python.svg" width="19.6%" align="top" alt="Python"></a><a href="https://github.com/Leandroapolinario/QIHackathon-Validacao-de-PIX"><img src="./assets/tecla-fastapi.svg" width="19.6%" align="top" alt="FastAPI"></a><a href="https://www.credly.com/users/leandro-leite.a102e1e2"><img src="./assets/tecla-mongodb.svg" width="19.6%" align="top" alt="MongoDB"></a><a href="https://github.com/Leandroapolinario/Sistema-Bancario-QiTech-Bootcamp"><img src="./assets/tecla-postgresql.svg" width="19.6%" align="top" alt="PostgreSQL"></a><a href="https://www.credly.com/users/leandro-leite.a102e1e2"><img src="./assets/tecla-rag.svg" width="19.6%" align="top" alt="RAG"></a><br><a href="https://github.com/Leandroapolinario/api-produtos/blob/main/Dockerfile"><img src="./assets/tecla-docker.svg" width="19.6%" align="top" alt="Docker"></a><a href="https://www.linkedin.com/in/leandroapleite/"><img src="./assets/tecla-kubernetes.svg" width="19.6%" align="top" alt="Kubernetes"></a><a href="https://www.linkedin.com/in/leandroapleite/"><img src="./assets/tecla-argocd.svg" width="19.6%" align="top" alt="Argo CD"></a><a href="https://github.com/Leandroapolinario/api-produtos/actions"><img src="./assets/tecla-actions.svg" width="19.6%" align="top" alt="Actions"></a><a href="https://github.com/Leandroapolinario?tab=repositories"><img src="./assets/tecla-git.svg" width="19.6%" align="top" alt="Git"></a></div>
 
 ## Atividade no GitHub
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/atividade-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/atividade.svg" width="100%" alt="Calendário de contribuições, repositórios e divisão entre commits, pull requests, issues e revisões">
+</picture>
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=Leandroapolinario&locale=pt-br&show_icons=true&custom_title=Meus%20n%C3%BAmeros%20no%20GitHub&icon_color=A855F7&ring_color=A855F7&hide_border=true&bg_color=070707&title_color=C084FC&text_color=E9D5FF" alt="Estatísticas do GitHub">
