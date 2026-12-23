@@ -1,0 +1,29 @@
+name: Cobrinha de contribuições
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=%237C3AED&color_dots=%23ebedf0,%23D8B4FE,%23C084FC,%23A855F7,%237C3AED
+            dist/snake-dark.svg?color_snake=%23C084FC&color_dots=%23161b22,%234C1D95,%236D28D9,%239333EA,%23C084FC
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
