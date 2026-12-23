@@ -43,8 +43,12 @@ Estagiário de desenvolvimento full stack na Diretoria de Dados e IA da Vivo, em
 ## Atividade no GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Leandroapolinario&locale=pt-br&show_icons=true&hide=commits,issues&show=prs_merged&hide_rank=true&icon_color=A855F7&hide_border=true&bg_color=070707&title_color=C084FC&text_color=E9D5FF" alt="Estatísticas do GitHub">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Leandroapolinario&locale=pt-br&show_icons=true&custom_title=Meus%20n%C3%BAmeros%20no%20GitHub&icon_color=A855F7&ring_color=A855F7&hide_border=true&bg_color=070707&title_color=C084FC&text_color=E9D5FF" alt="Estatísticas do GitHub">
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leandroapolinario&locale=pt-br&layout=compact&langs_count=8&hide=html,css,jupyter%20notebook&hide_border=true&bg_color=070707&title_color=C084FC&text_color=E9D5FF" alt="Linguagens mais usadas, sem HTML, CSS e notebooks">
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Leandroapolinario&locale=pt_BR&hide_border=true&background=070707&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="Total de contribuições, sequência atual e maior sequência">
 </div>
 
 <div align="center">
