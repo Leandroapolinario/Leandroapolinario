@@ -5,7 +5,7 @@
 
 <div align="center">
   <br>
-  <a href="https://portfolio-silk-kappa-72.vercel.app/"><img src="./assets/botao-portfolio.svg" height="36" alt="Portfólio"></a>
+  <a href="https://leandroleite-portfolio.vercel.app/"><img src="./assets/botao-portfolio.svg" height="36" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/leandroapleite/"><img src="./assets/botao-linkedin.svg" height="36" alt="LinkedIn"></a>
   <a href="mailto:leandro.ap.leite@gmail.com"><img src="./assets/botao-email.svg" height="36" alt="E-mail"></a>
   <a href="https://www.credly.com/users/leandro-leite.a102e1e2"><img src="./assets/botao-credly.svg" height="36" alt="Credly"></a>
