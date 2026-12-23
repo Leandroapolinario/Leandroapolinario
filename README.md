@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/retrato-mobile.svg">
-  <img src="./assets/retrato.svg" width="100%" alt="Leandro Apolinário Leite, desenvolvedor full stack em estágio na Vivo, área de Dados e IA, em São Paulo. Retrato formado pelas palavras Direito, marketing, produto e código. Busca vaga júnior ou pleno.">
+  <img src="./assets/retrato.svg" width="100%" alt="Leandro Apolinário Leite, AI Engineer em estágio na Vivo, área de Dados e IA, em São Paulo. Retrato formado pelas palavras Direito, marketing, produto e código. Busca vaga júnior ou pleno.">
 </picture>
 
 <div align="center">
