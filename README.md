@@ -50,8 +50,8 @@ Clique em uma tecla para ver onde uso cada tecnologia.
 </picture>
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Leandroapolinario&locale=pt-br&show_icons=true&custom_title=Meus%20n%C3%BAmeros%20no%20GitHub&icon_color=A855F7&ring_color=A855F7&hide_border=true&bg_color=070707&title_color=C084FC&text_color=E9D5FF" alt="Estatísticas do GitHub">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leandroapolinario&locale=pt-br&layout=compact&langs_count=8&hide=html,css,jupyter%20notebook&hide_border=true&bg_color=070707&title_color=C084FC&text_color=E9D5FF" alt="Linguagens mais usadas, sem HTML, CSS e notebooks">
+  <img src="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/numeros.svg" width="392" alt="Meus números no GitHub: contribuições, commits, pull requests e repositórios">
+  <img src="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/linguagens.svg" width="392" alt="Linguagens mais usadas, sem HTML, CSS e notebooks">
 </div>
 
 <div align="center">
