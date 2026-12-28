@@ -1,5 +1,5 @@
-"""Gera os gráficos do perfil em dist/: atividade (e versão para celular), números e linguagens."""
-import html, json, os, sys, urllib.request
+"""Gera os gráficos do perfil em dist/: atividade (e versão para celular), números, linguagens e sequência."""
+import datetime, html, json, os, sys, urllib.request
 
 BG, BORDA, TEXTO, SUAVE, ROXO, ROSA = "#0B0714", "#4C1D95", "#F3E8FF", "#B9A5DB", "#C084FC", "#F472B6"
 QUERY = """query($u:String!){user(login:$u){
@@ -12,8 +12,8 @@ QUERY = """query($u:String!){user(login:$u){
  pullRequestContributionsByRepository(maxRepositories:20){repository{nameWithOwner isPrivate} contributions{totalCount}}}}}"""
 
 
-def buscar(usuario, token):
-    corpo = json.dumps({"query": QUERY, "variables": {"u": usuario}}).encode()
+def buscar(usuario, token, query=QUERY):
+    corpo = json.dumps({"query": query, "variables": {"u": usuario}}).encode()
     req = urllib.request.Request("https://api.github.com/graphql", corpo, {"Authorization": f"bearer {token}"})
     dados = json.load(urllib.request.urlopen(req, timeout=30))
     if dados.get("errors"):
@@ -140,8 +140,42 @@ def linguagens(u, pasta):
     salvar(f"{pasta}/linguagens.svg", 392, 200, o, "Linguagens mais usadas, sem HTML, CSS e notebooks")
 
 
+def data(d):
+    d = datetime.date.fromisoformat(d)
+    return f"{d.day} {'jan fev mar abr mai jun jul ago set out nov dez'.split()[d.month-1]} {d.year}"
+
+
+def dias(usuario, token):
+    """Todos os dias com o número de contribuições, do primeiro ano ativo até hoje."""
+    anos = buscar(usuario, token, "query($u:String!){user(login:$u){contributionsCollection{contributionYears}}}")["contributionsCollection"]["contributionYears"]
+    partes = " ".join(f'a{a}:contributionsCollection(from:"{a}-01-01T00:00:00Z",to:"{a}-12-31T23:59:59Z"){{contributionCalendar{{weeks{{contributionDays{{date contributionCount}}}}}}}}' for a in anos)
+    u = buscar(usuario, token, "query($u:String!){user(login:$u){%s}}" % partes)
+    hoje = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    todos = {d["date"]: d["contributionCount"] for c in u.values() for s in c["contributionCalendar"]["weeks"] for d in s["contributionDays"]}
+    return sorted((d, n) for d, n in todos.items() if d <= hoje)
+
+
+def sequencia(lista, pasta):
+    maior = atual = []
+    for i, (d, n) in enumerate(lista):
+        if n:
+            atual = atual + [d]
+        elif i < len(lista) - 1:  # hoje ainda sem contribuição não quebra a sequência
+            atual = []
+        if len(atual) > len(maior):
+            maior = atual
+    ativos = [d for d, n in lista if n]
+    faixa = lambda s: ["", ""] if not s else [data(s[0]), "a " + data(s[-1])] if len(s) > 1 else [data(s[0]), ""]
+    o = f'<path d="M166 34V166M330 34V166" stroke="{BORDA}" stroke-width="2"/>'
+    for x, n, nome, (a, b) in ((84, sum(n for _, n in lista), "Contribuições", ["desde " + data(ativos[0]) if ativos else "", ""]), (412, len(maior), "Maior sequência", faixa(maior))):
+        o += t(x, 88, n, 32, "#fff", 700, "middle") + t(x, 118, nome, 16, TEXTO, 600, "middle") + t(x, 142, a, 13, SUAVE, 400, "middle") + t(x, 160, b, 13, SUAVE, 400, "middle")
+    o += f'<circle cx="248" cy="74" r="42" fill="none" stroke="{ROXO}" stroke-width="6"/>' + t(248, 86, len(atual), 32, "#fff", 700, "middle") + t(248, 144, "Sequência atual", 16, ROXO, 700, "middle") + t(248, 164, "dia seguido" if len(atual) == 1 else "dias seguidos", 13, SUAVE, 400, "middle")
+    salvar(f"{pasta}/sequencia.svg", 496, 196, o, "Total de contribuições, sequência atual e maior sequência")
+
+
 if __name__ == "__main__":
     u = buscar(os.environ["USUARIO"], os.environ["GITHUB_TOKEN"])
     desenhar(u["contributionsCollection"], "dist")
     numeros(u, "dist")
     linguagens(u, "dist")
+    sequencia(dias(os.environ["USUARIO"], os.environ["GITHUB_TOKEN"]), "dist")

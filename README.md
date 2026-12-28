@@ -55,7 +55,7 @@ Clique em uma tecla para ver onde uso cada tecnologia.
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Leandroapolinario&locale=pt_BR&hide_border=true&background=070707&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="Total de contribuições, sequência atual e maior sequência">
+  <img src="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/sequencia.svg" width="496" alt="Total de contribuições, sequência atual e maior sequência">
 </div>
 
 <div align="center">
