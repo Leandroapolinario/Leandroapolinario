@@ -50,7 +50,7 @@ Clique em uma tecla para ver onde uso cada tecnologia.
 </picture>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/numeros.svg" width="392" alt="Meus números no GitHub: contribuições, commits, pull requests e repositórios">
+  <img src="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/numeros.svg" width="392" alt="Meus números no GitHub: contribuições, commits, pull requests e estrelas">
   <img src="https://raw.githubusercontent.com/Leandroapolinario/Leandroapolinario/output/linguagens.svg" width="392" alt="Linguagens mais usadas, sem HTML, CSS e notebooks">
 </div>
 
